@@ -1,0 +1,4 @@
+# -*- coding: utf-8 -*-
+#+title: Wiki
+* Como setear git
+Una vez se entra a la VM a través de ~vagrant ssh~, ingresar el comando ~echo "alias git-dbd='git --git-dir=$HOME/direccionAlProyecto/.gitDBD/ --work-tree=$HOME/direccionAlProyecto/'" >> $HOME/.bashrc; . $HOME/.bashrc~. Una vez hecho esto, Dirigirse a la carpeta contenedora del proyecto e ingresar el comando ~git clone --bare https://github.com/Evantastic/lab_dbd_grupo6.git .gitDBD; git-dbd checkout~. Una vez hecho esto, cualquier interaccion que se desee hacer con el repositorio en l[inea, se debe hacer a través del comando ~git-dbd~.
